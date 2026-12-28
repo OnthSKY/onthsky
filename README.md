@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<img src="assets/banner.svg" width="100%" alt="Kemal Yoğurt, software engineer. A street of small shops at sunset, lights coming on as a shuttle bus drives by.">
+<img src="assets/banner.svg" width="100%" alt="Kemal Yoğurt, software engineer. An AI network in the sunset sky sends signals down to a street of small shops.">
 
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
@@ -8,64 +8,28 @@
   <a href="mailto:kemal.yogurt0@gmail.com">kemal.yogurt0@gmail.com</a>
 </p>
 
-I'm a full-stack engineer from Türkiye. I design, build, ship and run my own products end to end: the .NET API, the web panel, the mobile app, and the Linux server they live on. Most of them replace a paper notebook someone was still using.
-
-## What I build
+I'm a full-stack engineer from Türkiye who builds and runs his own products end to end. Most of them replace a paper notebook someone was still using.
 
 <p align="center">
   <a href="https://isdostum.com"><img src="assets/isdostum.svg" width="32%" alt="İşDostum"></a>
   <a href="https://onthsky.com/en/urunler/sanal-pos/"><img src="assets/sanal-pos.svg" width="32%" alt="Sanal POS"></a>
-  <a href="#mobile"><img src="assets/mobile.svg" width="32%" alt="Mobile apps"></a>
+  <a href="#ai"><img src="assets/mobile.svg" width="32%" alt="Mobile apps"></a>
   <a href="https://seferdefterim.com"><img src="assets/sefer-defterim.svg" width="32%" alt="Sefer Defterim"></a>
   <a href="https://senetyaz.com"><img src="assets/senetyaz.svg" width="32%" alt="SenetYaz"></a>
-  <a href="#devpilot--in-development"><img src="assets/devpilot.svg" width="32%" alt="DevPilot"></a>
+  <a href="#ai"><img src="assets/devpilot.svg" width="32%" alt="DevPilot"></a>
 </p>
 
-### [İşDostum](https://isdostum.com) · live
+- **[İşDostum](https://isdostum.com):** sales, stock, customer accounts and store credit for small shops. Web and mobile.
+- **[Sanal POS](https://onthsky.com/en/urunler/sanal-pos/):** virtual POS collections, refunds and end-of-day reconciliation. Getting ready to go live.
+- **[Sefer Defterim](https://seferdefterim.com):** a trip log for shuttle drivers that also works offline.
+- **[SenetYaz](https://senetyaz.com):** fill in a Turkish promissory note, download the PDF.
 
-Runs a small shop's day: quick sales with barcode scanning, stock by branch and warehouse, customer accounts and store credit, cash and bank, staff records. Multi-tenant, with templates for different trades.<br>
-`.NET` `Next.js` `React Native` `PostgreSQL` `Docker`
+## AI
 
-### [Sanal POS](https://onthsky.com/en/urunler/sanal-pos/) · getting ready to go live
+<img src="assets/ai.svg" width="100%" alt="A receipt is scanned, passes through a neural network and comes out as total, date and type.">
 
-A payments platform with its own admin panel. It tracks virtual POS collections, cancellations and refunds, reconciles physical terminals at the end of the day, and shows what each merchant is owed.<br>
-`.NET` `C#`
+I'm building a mobile app that reads receipts, meals and other photos, and **DevPilot**, a platform for orchestrating AI agents. Before that I worked on document recognition with Azure OCR.
 
-### Mobile
+## Tools
 
-- **İşDostum mobile:** the shop's sales, stock and accounts on the phone. `React Native`
-- **AI photo tracker, in development:** reads receipts, meals and other photos, while the backend keeps the AI bill low. `.NET 10` `EF Core` `PostgreSQL` `Claude API`
-
-### [Sefer Defterim](https://seferdefterim.com) · live
-
-A trip log for shuttle drivers. It works offline, adds up extra-work earnings, and exports a PDF statement to share over WhatsApp. I had the first version live and in use within 24 hours.<br>
-`React` `SQLite` `Offline-first`
-
-### [SenetYaz](https://senetyaz.com) · live
-
-Fills in a Turkish promissory note and gives you a PDF to sign. No account needed, and the data never leaves the device.<br>
-`TypeScript`
-
-### DevPilot · in development
-
-A platform for orchestrating AI agents.<br>
-`TypeScript`
-
-Before my own products I worked on enterprise systems: an employee benefits platform, document recognition with Azure OCR, and approval workflows on eBA BPM.
-
-## Tools I reach for
-
-| | |
-|---|---|
-| **Backend** | C#, .NET, EF Core, CQRS with MediatR, RabbitMQ |
-| **Frontend and mobile** | React, Next.js, TypeScript, React Native, Kotlin |
-| **Data** | PostgreSQL, SQL Server, SQLite |
-| **Running it** | Docker, Caddy, Linux, GitLab CI/CD, Azure |
-
-## Code you can read
-
-My products live in private repositories. These are earlier public ones, mostly from when I was learning:
-
-- [.NetCore_Enterprise_Architecture](https://github.com/OnthSKY/.NetCore_Enterprise_Architecture): layered .NET solution with AOP, Autofac and FluentValidation
-- [AcademicProject](https://github.com/OnthSKY/AcademicProject): Android app that measures sync against async calls with Retrofit and coroutines
-- [Recipe_Notes_Android_App](https://github.com/OnthSKY/Recipe_Notes_Android_App): recipe notebook in Kotlin
+`C#` `.NET` `EF Core` `PostgreSQL` `React` `Next.js` `React Native` `TypeScript` `Claude API` `Azure` `Docker` `Linux`
