@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<img src="assets/showcase.tr.svg" width="100%" alt="Kemal Yoğurt, girişimci ve yazılım mühendisi. Geliştirdiği ürünlerin akan duvarı: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot ve diğerleri.">
+<picture><source media="(max-width: 767px)" srcset="assets/showcase-m.tr.svg"><img src="assets/showcase.tr.svg" width="100%" alt="Kemal Yoğurt, girişimci ve yazılım mühendisi. Geliştirdiği ürünlerin akan duvarı: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot ve diğerleri."></picture>
 
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
@@ -12,20 +12,20 @@ Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum.
 
 **Uzaktan çalışmaya ve yeni projelere açığım:** [bana yaz](mailto:kemal.yogurt0@gmail.com).
 
-<img src="assets/impact.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 30+ SAP ve CRM entegrasyonu, 10.000+ çalışan ölçeği, 5+ yıl deneyim">
+<picture><source media="(max-width: 767px)" srcset="assets/impact-m.tr.svg"><img src="assets/impact.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 30+ SAP ve CRM entegrasyonu, 10.000+ çalışan ölçeği, 5+ yıl deneyim"></picture>
 
 ## Uçtan uca
 
-<img src="assets/process.tr.svg" width="100%" alt="İş analizi, proje yönetimi, geliştirme, CI/CD, sunucu, yayın ve takip">
+<picture><source media="(max-width: 767px)" srcset="assets/process-m.tr.svg"><img src="assets/process.tr.svg" width="100%" alt="İş analizi, proje yönetimi, geliştirme, CI/CD, sunucu, yayın ve takip"></picture>
 
 Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, ardından Linux sunucunun sıfırdan kurulumu, Docker, domain ve SSL, CI/CD ve yayından sonra sistemin ayakta tutulması.
 
 ## Girişimler
 
 <p align="center">
-  <a href="https://isdostum.com"><img src="assets/isdostum.svg" width="32%" alt="İşDostum"></a>
-  <a href="https://onthsky.com/urunler/sanal-pos/"><img src="assets/sanal-pos.svg" width="32%" alt="Sanal POS"></a>
-  <a href="https://bytimex.yazilimmimari.com/en"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></a>
+  <a href="https://isdostum.com"><picture><source media="(max-width: 767px)" srcset="assets/isdostum-m.svg"><img src="assets/isdostum.svg" width="32%" alt="İşDostum"></picture></a>
+  <a href="https://onthsky.com/urunler/sanal-pos/"><picture><source media="(max-width: 767px)" srcset="assets/sanal-pos-m.svg"><img src="assets/sanal-pos.svg" width="32%" alt="Sanal POS"></picture></a>
+  <a href="https://bytimex.yazilimmimari.com/en"><picture><source media="(max-width: 767px)" srcset="assets/bytimex-m.svg"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></picture></a>
 </p>
 
 - **[İşDostum](https://isdostum.com):** farklı sektörlerdeki işletmeler için çok kiracılı yönetim platformu. Web, [App Store](https://apps.apple.com/tr/app/id6848138569) ve [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
@@ -35,9 +35,9 @@ Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, a
 ## Kurumsal ve müşteri projeleri
 
 <p align="center">
-  <a href="https://onthsky.com/urunler/sanshine-cuzdan/"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></a>
-  <a href="https://onthsky.com/urunler/sanflex/"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></a>
-  <a href="https://tekinustadondurma.com"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></a>
+  <a href="https://onthsky.com/urunler/sanshine-cuzdan/"><picture><source media="(max-width: 767px)" srcset="assets/cuzdan-m.svg"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></picture></a>
+  <a href="https://onthsky.com/urunler/sanflex/"><picture><source media="(max-width: 767px)" srcset="assets/sanflex-m.svg"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></picture></a>
+  <a href="https://tekinustadondurma.com"><picture><source media="(max-width: 767px)" srcset="assets/tekinusta-m.svg"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></picture></a>
 </p>
 
 - **[Cüzdan](https://onthsky.com/urunler/sanshine-cuzdan/), SANKO:** fişi OCR ile okuyup onay akışını yürüten masraf platformu.
@@ -50,12 +50,12 @@ Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası ol
 
 ## Yapay zekâ ve mobil
 
-<img src="assets/agents.tr.svg" width="100%" alt="Bir ihtiyaç yazılıyor, yapay zekâ ajanları analiz edip kodluyor ve test ediyor, biten uygulama stok uyarısı gönderiyor">
+<picture><source media="(max-width: 767px)" srcset="assets/agents-m.tr.svg"><img src="assets/agents.tr.svg" width="100%" alt="Bir ihtiyaç yazılıyor, yapay zekâ ajanları analiz edip kodluyor ve test ediyor, biten uygulama stok uyarısı gönderiyor"></picture>
 
 <p align="center">
-  <img src="assets/mobil.svg" width="32%" alt="Yapay zekâlı mobil uygulamalar">
-  <img src="assets/devpilot.svg" width="32%" alt="DevPilot">
-  <img src="assets/belge-ai.svg" width="32%" alt="Belge yapay zekâsı">
+  <picture><source media="(max-width: 767px)" srcset="assets/mobil-m.svg"><img src="assets/mobil.svg" width="32%" alt="Yapay zekâlı mobil uygulamalar"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/devpilot-m.svg"><img src="assets/devpilot.svg" width="32%" alt="DevPilot"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/belge-ai-m.svg"><img src="assets/belge-ai.svg" width="32%" alt="Belge yapay zekâsı"></picture>
 </p>
 
 - **Mobil + AI:** fiş, yemek ve başka fotoğrafları anlayan, geliştirme aşamasında bir uygulama.
@@ -65,9 +65,9 @@ Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası ol
 ## Küçük ürünler
 
 <p align="center">
-  <a href="https://seferdefterim.com"><img src="assets/sefer-defterim.svg" width="32%" alt="Sefer Defterim"></a>
-  <a href="https://senetyaz.com"><img src="assets/senetyaz.svg" width="32%" alt="SenetYaz"></a>
-  <img src="assets/satinalim.svg" width="32%" alt="SatınAlım">
+  <a href="https://seferdefterim.com"><picture><source media="(max-width: 767px)" srcset="assets/sefer-defterim-m.svg"><img src="assets/sefer-defterim.svg" width="32%" alt="Sefer Defterim"></picture></a>
+  <a href="https://senetyaz.com"><picture><source media="(max-width: 767px)" srcset="assets/senetyaz-m.svg"><img src="assets/senetyaz.svg" width="32%" alt="SenetYaz"></picture></a>
+  <picture><source media="(max-width: 767px)" srcset="assets/satinalim-m.svg"><img src="assets/satinalim.svg" width="32%" alt="SatınAlım"></picture>
 </p>
 
 - **[Sefer Defterim](https://seferdefterim.com):** servis şoförleri için çevrimdışı da çalışan sefer defteri.

@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<img src="assets/showcase.svg" width="100%" alt="Kemal Yoğurt, entrepreneur and software engineer. A moving wall of the products he has built: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot and more.">
+<picture><source media="(max-width: 767px)" srcset="assets/showcase-m.svg"><img src="assets/showcase.svg" width="100%" alt="Kemal Yoğurt, entrepreneur and software engineer. A moving wall of the products he has built: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot and more."></picture>
 
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
@@ -12,20 +12,20 @@ I start my own ventures and build professional software for companies. I take a 
 
 **Open to remote work and new projects:** [write to me](mailto:kemal.yogurt0@gmail.com).
 
-<img src="assets/impact.svg" width="100%" alt="100+ processes digitised, 30+ SAP and CRM integrations, 10,000+ employee scale, 5+ years of experience">
+<picture><source media="(max-width: 767px)" srcset="assets/impact-m.svg"><img src="assets/impact.svg" width="100%" alt="100+ processes digitised, 30+ SAP and CRM integrations, 10,000+ employee scale, 5+ years of experience"></picture>
 
 ## End to end
 
-<img src="assets/process.svg" width="100%" alt="Analysis, planning, development, CI/CD, servers, operations">
+<picture><source media="(max-width: 767px)" srcset="assets/process-m.svg"><img src="assets/process.svg" width="100%" alt="Analysis, planning, development, CI/CD, servers, operations"></picture>
 
 I handle the whole path: business analysis, project management, development, then setting up the Linux server from scratch, Docker, domains and SSL, CI/CD, and keeping the system running after launch.
 
 ## Ventures
 
 <p align="center">
-  <a href="https://isdostum.com"><img src="assets/isdostum.svg" width="32%" alt="İşDostum"></a>
-  <a href="https://onthsky.com/en/urunler/sanal-pos/"><img src="assets/sanal-pos.svg" width="32%" alt="Sanal POS"></a>
-  <a href="https://bytimex.yazilimmimari.com/en"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></a>
+  <a href="https://isdostum.com"><picture><source media="(max-width: 767px)" srcset="assets/isdostum-m.svg"><img src="assets/isdostum.svg" width="32%" alt="İşDostum"></picture></a>
+  <a href="https://onthsky.com/en/urunler/sanal-pos/"><picture><source media="(max-width: 767px)" srcset="assets/sanal-pos-m.svg"><img src="assets/sanal-pos.svg" width="32%" alt="Sanal POS"></picture></a>
+  <a href="https://bytimex.yazilimmimari.com/en"><picture><source media="(max-width: 767px)" srcset="assets/bytimex-m.svg"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></picture></a>
 </p>
 
 - **[İşDostum](https://isdostum.com):** multi-tenant business management for companies in different sectors. On the web, [App Store](https://apps.apple.com/tr/app/id6848138569) and [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
@@ -35,9 +35,9 @@ I handle the whole path: business analysis, project management, development, the
 ## Corporate and client work
 
 <p align="center">
-  <a href="https://onthsky.com/en/urunler/sanshine-cuzdan/"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></a>
-  <a href="https://onthsky.com/en/urunler/sanflex/"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></a>
-  <a href="https://tekinustadondurma.com"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></a>
+  <a href="https://onthsky.com/en/urunler/sanshine-cuzdan/"><picture><source media="(max-width: 767px)" srcset="assets/cuzdan-m.svg"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></picture></a>
+  <a href="https://onthsky.com/en/urunler/sanflex/"><picture><source media="(max-width: 767px)" srcset="assets/sanflex-m.svg"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></picture></a>
+  <a href="https://tekinustadondurma.com"><picture><source media="(max-width: 767px)" srcset="assets/tekinusta-m.svg"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></picture></a>
 </p>
 
 - **[Cüzdan](https://onthsky.com/en/urunler/sanshine-cuzdan/), SANKO:** expense platform that reads receipts with OCR and runs the approval flow.
@@ -50,12 +50,12 @@ Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the t
 
 ## AI and mobile
 
-<img src="assets/agents.svg" width="100%" alt="A request is typed, AI agents analyse, code and test it, and the finished app sends a low stock alert">
+<picture><source media="(max-width: 767px)" srcset="assets/agents-m.svg"><img src="assets/agents.svg" width="100%" alt="A request is typed, AI agents analyse, code and test it, and the finished app sends a low stock alert"></picture>
 
 <p align="center">
-  <img src="assets/mobile.svg" width="32%" alt="Mobile apps with AI">
-  <img src="assets/devpilot.svg" width="32%" alt="DevPilot">
-  <img src="assets/document-ai.svg" width="32%" alt="Document AI">
+  <picture><source media="(max-width: 767px)" srcset="assets/mobile-m.svg"><img src="assets/mobile.svg" width="32%" alt="Mobile apps with AI"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/devpilot-m.svg"><img src="assets/devpilot.svg" width="32%" alt="DevPilot"></picture>
+  <picture><source media="(max-width: 767px)" srcset="assets/document-ai-m.svg"><img src="assets/document-ai.svg" width="32%" alt="Document AI"></picture>
 </p>
 
 - **Mobile + AI:** an app in development that understands receipts, meals and other photos.
@@ -65,9 +65,9 @@ Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the t
 ## Smaller products
 
 <p align="center">
-  <a href="https://seferdefterim.com"><img src="assets/sefer-defterim.svg" width="32%" alt="Sefer Defterim"></a>
-  <a href="https://senetyaz.com"><img src="assets/senetyaz.svg" width="32%" alt="SenetYaz"></a>
-  <img src="assets/satinalim.svg" width="32%" alt="SatınAlım">
+  <a href="https://seferdefterim.com"><picture><source media="(max-width: 767px)" srcset="assets/sefer-defterim-m.svg"><img src="assets/sefer-defterim.svg" width="32%" alt="Sefer Defterim"></picture></a>
+  <a href="https://senetyaz.com"><picture><source media="(max-width: 767px)" srcset="assets/senetyaz-m.svg"><img src="assets/senetyaz.svg" width="32%" alt="SenetYaz"></picture></a>
+  <picture><source media="(max-width: 767px)" srcset="assets/satinalim-m.svg"><img src="assets/satinalim.svg" width="32%" alt="SatınAlım"></picture>
 </p>
 
 - **[Sefer Defterim](https://seferdefterim.com):** offline-ready trip log for shuttle drivers.
