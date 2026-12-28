@@ -12,7 +12,7 @@ Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum.
 
 **Uzaktan çalışmaya ve yeni projelere açığım:** [bana yaz](mailto:kemal.yogurt0@gmail.com).
 
-<img src="assets/stats.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 5+ yıl deneyim, 6+ yayınlanan proje, 10.000+ çalışan ölçeğinde Sanflex">
+<img src="assets/impact.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 30+ SAP ve CRM entegrasyonu, 10.000+ çalışan ölçeği, 5+ yıl deneyim">
 
 ## Uçtan uca
 
@@ -42,12 +42,15 @@ Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, a
 
 - **[Cüzdan](https://onthsky.com/urunler/sanshine-cuzdan/), SANKO:** fişi OCR ile okuyup onay akışını yürüten masraf platformu.
 - **[Sanflex](https://onthsky.com/urunler/sanflex/), SANKO:** çalışanların yan haklarını kendilerinin seçtiği platform.
+- **eBA BPM, SANKO:** 10.000'den fazla çalışanı olan yapıda, 2.500'den fazla aktif çalışanın kullandığı iş akışı platformunu yönettim; 100'den fazla süreci analiz ettim, geliştirdim veya iyileştirdim.
+- **SAP ve CRM, SANKO:** kurumsal sistemler arasında 30'dan fazla entegrasyon.
 - **[Tekin Usta Dondurma](https://tekinustadondurma.com):** çok şubeli dondurma firması için yönetim paneli ve web sitesi. Modüller: şube ve günlük kasa, depo ve stok, sevkiyat, ürün, tedarikçi, personel ve avans, araç, sigorta, belge ve raporlar.
-- **İş akışları:** eBA BPM üzerinde analiz ettiğim, geliştirdiğim, entegre ettiğim veya iyileştirdiğim 100'den fazla süreç.
 
 Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası olarak geliştirmenin yanında iş analizi ve proje yönetimi de yaptım.
 
 ## Yapay zekâ ve mobil
+
+<img src="assets/agents.tr.svg" width="100%" alt="Bir ihtiyaç yazılıyor, yapay zekâ ajanları analiz edip kodluyor ve test ediyor, biten uygulama stok uyarısı gönderiyor">
 
 <p align="center">
   <img src="assets/mobil.svg" width="32%" alt="Yapay zekâlı mobil uygulamalar">
@@ -80,5 +83,6 @@ Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası ol
 | **Web** | React, Next.js, Angular |
 | **Mobil** | React Native, Android |
 | **Veri** | PostgreSQL, SQL Server, SQLite |
+| **Entegrasyon** | SAP, CRM, eBA BPM, REST, SOAP |
 | **Yapay zekâ** | Claude API, Azure OCR |
 | **Altyapı** | Docker, Linux, Caddy, Azure, GitLab CI/CD |

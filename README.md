@@ -12,7 +12,7 @@ I start my own ventures and build professional software for companies. I take a 
 
 **Open to remote work and new projects:** [write to me](mailto:kemal.yogurt0@gmail.com).
 
-<img src="assets/stats.svg" width="100%" alt="100+ processes digitised, 5+ years of experience, 6+ projects published, Sanflex built for 10,000+ employees">
+<img src="assets/impact.svg" width="100%" alt="100+ processes digitised, 30+ SAP and CRM integrations, 10,000+ employee scale, 5+ years of experience">
 
 ## End to end
 
@@ -42,12 +42,15 @@ I handle the whole path: business analysis, project management, development, the
 
 - **[Cüzdan](https://onthsky.com/en/urunler/sanshine-cuzdan/), SANKO:** expense platform that reads receipts with OCR and runs the approval flow.
 - **[Sanflex](https://onthsky.com/en/urunler/sanflex/), SANKO:** flexible benefits platform where employees choose their own.
+- **eBA BPM, SANKO:** I managed the workflow platform used by 2,500+ active employees in an organisation of 10,000+, and analysed, built or improved 100+ processes on it.
+- **SAP and CRM, SANKO:** 30+ integrations between corporate systems.
 - **[Tekin Usta Dondurma](https://tekinustadondurma.com):** management panel and website for a multi-branch ice cream company. Modules cover branches and daily cash, warehouse and stock, shipments, products, suppliers, staff and advances, vehicles, insurance, documents and reports.
-- **Workflows:** 100+ business processes analysed, built, integrated or improved on eBA BPM.
 
 Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the team there, on business analysis and project management as well as development.
 
 ## AI and mobile
+
+<img src="assets/agents.svg" width="100%" alt="A request is typed, AI agents analyse, code and test it, and the finished app sends a low stock alert">
 
 <p align="center">
   <img src="assets/mobile.svg" width="32%" alt="Mobile apps with AI">
@@ -80,5 +83,6 @@ Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the t
 | **Web** | React, Next.js, Angular |
 | **Mobile** | React Native, Android |
 | **Data** | PostgreSQL, SQL Server, SQLite |
+| **Integration** | SAP, CRM, eBA BPM, REST, SOAP |
 | **AI** | Claude API, Azure OCR |
 | **Infrastructure** | Docker, Linux, Caddy, Azure, GitLab CI/CD |
