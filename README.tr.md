@@ -5,14 +5,14 @@
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
   <a href="https://www.linkedin.com/in/kemal-yo%C4%9Furt-6169251a8/">LinkedIn</a> ·
-  <a href="mailto:kemal.yogurt0@gmail.com">kemal.yogurt0@gmail.com</a>
+  <a href="mailto:kemal.yogurt@onthsky.com">kemal.yogurt@onthsky.com</a>
 </p>
 
 Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum. Bir ürünü ilk fikirden çalışan sisteme kadar götürüyor, iş hangi dili ve aracı gerektiriyorsa onu kullanıyorum.
 
-**Uzaktan çalışmaya ve yeni projelere açığım:** [bana yaz](mailto:kemal.yogurt0@gmail.com).
+**Uzaktan çalışmaya ve yeni projelere açığım:** [bana yaz](mailto:kemal.yogurt@onthsky.com).
 
-<picture><source media="(max-width: 767px)" srcset="assets/impact-m.tr.svg"><img src="assets/impact.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 30+ SAP ve CRM entegrasyonu, 10.000+ çalışan ölçeği, 5+ yıl deneyim"></picture>
+<picture><source media="(max-width: 767px)" srcset="assets/impact-m.tr.svg"><img src="assets/impact.tr.svg" width="100%" alt="80+ dijitalleşen süreç, 30+ SAP ve CRM entegrasyonu, 10.000+ çalışan ölçeği, 4+ yıldır yazılım"></picture>
 
 ## Uçtan uca
 
@@ -30,7 +30,7 @@ Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, a
 
 - **[İşDostum](https://isdostum.com):** farklı sektörlerdeki işletmeler için çok kiracılı yönetim platformu. Web, [App Store](https://apps.apple.com/tr/app/id6848138569) ve [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
 - **[Sanal POS](https://onthsky.com/urunler/sanal-pos/):** tahsilat, iade ve mutabakat için ödeme platformu. Canlıya hazırlanıyor.
-- **[Bytimex](https://bytimex.yazilimmimari.com/en):** teklif toplama ve escrow ödemeli, endüstriyel tedarik için B2B pazaryeri.
+- **[Bytimex](https://bytimex.yazilimmimari.com/en):** teklif toplama ve escrow ödemeli, endüstriyel tedarik için B2B pazaryeri. Test sürümü.
 
 ## Kurumsal ve müşteri projeleri
 
@@ -42,7 +42,7 @@ Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, a
 
 - **[Cüzdan](https://onthsky.com/urunler/sanshine-cuzdan/), SANKO:** fişi OCR ile okuyup onay akışını yürüten masraf platformu.
 - **[Sanflex](https://onthsky.com/urunler/sanflex/), SANKO:** çalışanların yan haklarını kendilerinin seçtiği platform.
-- **eBA BPM, SANKO:** 10.000'den fazla çalışanı olan yapıda, 2.500'den fazla aktif çalışanın kullandığı iş akışı platformunu yönettim; 100'den fazla süreci analiz ettim, geliştirdim veya iyileştirdim.
+- **eBA BPM, SANKO:** 10.000'den fazla çalışanı olan yapıda, 2.500'den fazla aktif çalışanın kullandığı iş akışı platformunu yönettim; 80'den fazla süreci analiz ettim, geliştirdim veya iyileştirdim.
 - **SAP ve CRM, SANKO:** kurumsal sistemler arasında 30'dan fazla entegrasyon.
 - **[Tekin Usta Dondurma](https://tekinustadondurma.com):** çok şubeli dondurma firması için yönetim paneli ve web sitesi. Modüller: şube ve günlük kasa, depo ve stok, sevkiyat, ürün, tedarikçi, personel ve avans, araç, sigorta, belge ve raporlar.
 

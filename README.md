@@ -5,14 +5,14 @@
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
   <a href="https://www.linkedin.com/in/kemal-yo%C4%9Furt-6169251a8/">LinkedIn</a> ·
-  <a href="mailto:kemal.yogurt0@gmail.com">kemal.yogurt0@gmail.com</a>
+  <a href="mailto:kemal.yogurt@onthsky.com">kemal.yogurt@onthsky.com</a>
 </p>
 
 I start my own ventures and build professional software for companies. I take a product from the first idea to a running system, and I use whichever language and tools the job needs.
 
-**Open to remote work and new projects:** [write to me](mailto:kemal.yogurt0@gmail.com).
+**Open to remote work and new projects:** [write to me](mailto:kemal.yogurt@onthsky.com).
 
-<picture><source media="(max-width: 767px)" srcset="assets/impact-m.svg"><img src="assets/impact.svg" width="100%" alt="100+ processes digitised, 30+ SAP and CRM integrations, 10,000+ employee scale, 5+ years of experience"></picture>
+<picture><source media="(max-width: 767px)" srcset="assets/impact-m.svg"><img src="assets/impact.svg" width="100%" alt="80+ processes digitised, 30+ SAP and CRM integrations, 10,000+ employee scale, 4+ years building software"></picture>
 
 ## End to end
 
@@ -30,7 +30,7 @@ I handle the whole path: business analysis, project management, development, the
 
 - **[İşDostum](https://isdostum.com):** multi-tenant business management for companies in different sectors. On the web, [App Store](https://apps.apple.com/tr/app/id6848138569) and [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
 - **[Sanal POS](https://onthsky.com/en/urunler/sanal-pos/):** payment platform for collections, refunds and reconciliation. Getting ready to go live.
-- **[Bytimex](https://bytimex.yazilimmimari.com/en):** B2B marketplace for industrial sourcing, with quotes and escrow payments.
+- **[Bytimex](https://bytimex.yazilimmimari.com/en):** B2B marketplace for industrial sourcing, with quotes and escrow payments. Test version.
 
 ## Corporate and client work
 
@@ -42,7 +42,7 @@ I handle the whole path: business analysis, project management, development, the
 
 - **[Cüzdan](https://onthsky.com/en/urunler/sanshine-cuzdan/), SANKO:** expense platform that reads receipts with OCR and runs the approval flow.
 - **[Sanflex](https://onthsky.com/en/urunler/sanflex/), SANKO:** flexible benefits platform where employees choose their own.
-- **eBA BPM, SANKO:** I managed the workflow platform used by 2,500+ active employees in an organisation of 10,000+, and analysed, built or improved 100+ processes on it.
+- **eBA BPM, SANKO:** I managed the workflow platform used by 2,500+ active employees in an organisation of 10,000+, and analysed, built or improved 80+ processes on it.
 - **SAP and CRM, SANKO:** 30+ integrations between corporate systems.
 - **[Tekin Usta Dondurma](https://tekinustadondurma.com):** management panel and website for a multi-branch ice cream company. Modules cover branches and daily cash, warehouse and stock, shipments, products, suppliers, staff and advances, vehicles, insurance, documents and reports.
 
