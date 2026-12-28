@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <b>Türkçe</b></p>
 
-<img src="assets/hero.tr.svg" width="100%" alt="Kemal Yoğurt, girişimci ve yazılım mühendisi. Web, mobil, API, veri, ödeme, bulut ve yapay zekâ tek sistemde bağlı.">
+<img src="assets/showcase.tr.svg" width="100%" alt="Kemal Yoğurt, girişimci ve yazılım mühendisi. Geliştirdiği ürünlerin akan duvarı: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot ve diğerleri.">
 
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
@@ -10,6 +10,16 @@
 
 Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum. Bir ürünü ilk fikirden çalışan sisteme kadar götürüyor, iş hangi dili ve aracı gerektiriyorsa onu kullanıyorum.
 
+**Uzaktan çalışmaya ve yeni projelere açığım:** [bana yaz](mailto:kemal.yogurt0@gmail.com).
+
+<img src="assets/stats.tr.svg" width="100%" alt="100+ dijitalleşen süreç, 5+ yıl deneyim, 6+ yayınlanan proje, 10.000+ çalışan ölçeğinde Sanflex">
+
+## Uçtan uca
+
+<img src="assets/process.tr.svg" width="100%" alt="İş analizi, proje yönetimi, geliştirme, CI/CD, sunucu, yayın ve takip">
+
+Sürecin tamamını yürütüyorum: iş analizi, proje yönetimi, geliştirme, ardından Linux sunucunun sıfırdan kurulumu, Docker, domain ve SSL, CI/CD ve yayından sonra sistemin ayakta tutulması.
+
 ## Girişimler
 
 <p align="center">
@@ -18,7 +28,7 @@ Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum.
   <a href="https://bytimex.yazilimmimari.com/en"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></a>
 </p>
 
-- **[İşDostum](https://isdostum.com):** farklı sektörlerdeki işletmeler için çok kiracılı yönetim platformu. Web ve mobil.
+- **[İşDostum](https://isdostum.com):** farklı sektörlerdeki işletmeler için çok kiracılı yönetim platformu. Web, [App Store](https://apps.apple.com/tr/app/id6848138569) ve [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
 - **[Sanal POS](https://onthsky.com/urunler/sanal-pos/):** tahsilat, iade ve mutabakat için ödeme platformu. Canlıya hazırlanıyor.
 - **[Bytimex](https://bytimex.yazilimmimari.com/en):** teklif toplama ve escrow ödemeli, endüstriyel tedarik için B2B pazaryeri.
 
@@ -27,13 +37,15 @@ Kendi girişimlerimi kuruyor, şirketlere profesyonel yazılım geliştiriyorum.
 <p align="center">
   <a href="https://onthsky.com/urunler/sanshine-cuzdan/"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></a>
   <a href="https://onthsky.com/urunler/sanflex/"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></a>
-  <img src="assets/bpm.tr.svg" width="32%" alt="İş akışları">
+  <a href="https://tekinustadondurma.com"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></a>
 </p>
 
-- **[Cüzdan](https://onthsky.com/urunler/sanshine-cuzdan/):** fişi OCR ile okuyup onay akışını yürüten masraf platformu. Geliştiren ekipteydim.
-- **[Sanflex](https://onthsky.com/urunler/sanflex/):** çalışanların yan haklarını kendilerinin seçtiği platform. Geliştiren ekipteydim.
+- **[Cüzdan](https://onthsky.com/urunler/sanshine-cuzdan/), SANKO:** fişi OCR ile okuyup onay akışını yürüten masraf platformu.
+- **[Sanflex](https://onthsky.com/urunler/sanflex/), SANKO:** çalışanların yan haklarını kendilerinin seçtiği platform.
+- **[Tekin Usta Dondurma](https://tekinustadondurma.com):** çok şubeli dondurma firması için yönetim paneli ve web sitesi. Modüller: şube ve günlük kasa, depo ve stok, sevkiyat, ürün, tedarikçi, personel ve avans, araç, sigorta, belge ve raporlar.
 - **İş akışları:** eBA BPM üzerinde analiz ettiğim, geliştirdiğim, entegre ettiğim veya iyileştirdiğim 100'den fazla süreç.
-- **[Tekin Usta Dondurma](https://tekinustadondurma.com):** çok şubeli dondurma markası için ERP ve web sitesi.
+
+Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası olarak geliştirmenin yanında iş analizi ve proje yönetimi de yaptım.
 
 ## Yapay zekâ ve mobil
 

@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.tr.md">Türkçe</a></p>
 
-<img src="assets/hero.svg" width="100%" alt="Kemal Yoğurt, entrepreneur and software engineer. Web, mobile, API, data, payments, cloud and AI connected as one system.">
+<img src="assets/showcase.svg" width="100%" alt="Kemal Yoğurt, entrepreneur and software engineer. A moving wall of the products he has built: İşDostum, Bytimex, Sefer Defterim, SenetYaz, Sanal POS, DevPilot and more.">
 
 <p align="center">
   <a href="https://onthsky.com"><b>onthsky.com</b></a> ·
@@ -10,6 +10,16 @@
 
 I start my own ventures and build professional software for companies. I take a product from the first idea to a running system, and I use whichever language and tools the job needs.
 
+**Open to remote work and new projects:** [write to me](mailto:kemal.yogurt0@gmail.com).
+
+<img src="assets/stats.svg" width="100%" alt="100+ processes digitised, 5+ years of experience, 6+ projects published, Sanflex built for 10,000+ employees">
+
+## End to end
+
+<img src="assets/process.svg" width="100%" alt="Analysis, planning, development, CI/CD, servers, operations">
+
+I handle the whole path: business analysis, project management, development, then setting up the Linux server from scratch, Docker, domains and SSL, CI/CD, and keeping the system running after launch.
+
 ## Ventures
 
 <p align="center">
@@ -18,7 +28,7 @@ I start my own ventures and build professional software for companies. I take a 
   <a href="https://bytimex.yazilimmimari.com/en"><img src="assets/bytimex.svg" width="32%" alt="Bytimex"></a>
 </p>
 
-- **[İşDostum](https://isdostum.com):** multi-tenant business management for companies in different sectors. Web and mobile.
+- **[İşDostum](https://isdostum.com):** multi-tenant business management for companies in different sectors. On the web, [App Store](https://apps.apple.com/tr/app/id6848138569) and [Google Play](https://play.google.com/store/apps/details?id=com.onthsky.isdostum).
 - **[Sanal POS](https://onthsky.com/en/urunler/sanal-pos/):** payment platform for collections, refunds and reconciliation. Getting ready to go live.
 - **[Bytimex](https://bytimex.yazilimmimari.com/en):** B2B marketplace for industrial sourcing, with quotes and escrow payments.
 
@@ -27,13 +37,15 @@ I start my own ventures and build professional software for companies. I take a 
 <p align="center">
   <a href="https://onthsky.com/en/urunler/sanshine-cuzdan/"><img src="assets/cuzdan.svg" width="32%" alt="Cüzdan"></a>
   <a href="https://onthsky.com/en/urunler/sanflex/"><img src="assets/sanflex.svg" width="32%" alt="Sanflex"></a>
-  <img src="assets/bpm.svg" width="32%" alt="Workflows">
+  <a href="https://tekinustadondurma.com"><img src="assets/tekinusta.svg" width="32%" alt="Tekin Usta ERP"></a>
 </p>
 
-- **[Cüzdan](https://onthsky.com/en/urunler/sanshine-cuzdan/):** expense platform that reads receipts with OCR and runs the approval flow. I was part of the team.
-- **[Sanflex](https://onthsky.com/en/urunler/sanflex/):** flexible benefits platform where employees choose their own. I was part of the team.
+- **[Cüzdan](https://onthsky.com/en/urunler/sanshine-cuzdan/), SANKO:** expense platform that reads receipts with OCR and runs the approval flow.
+- **[Sanflex](https://onthsky.com/en/urunler/sanflex/), SANKO:** flexible benefits platform where employees choose their own.
+- **[Tekin Usta Dondurma](https://tekinustadondurma.com):** management panel and website for a multi-branch ice cream company. Modules cover branches and daily cash, warehouse and stock, shipments, products, suppliers, staff and advances, vehicles, insurance, documents and reports.
 - **Workflows:** 100+ business processes analysed, built, integrated or improved on eBA BPM.
-- **[Tekin Usta Dondurma](https://tekinustadondurma.com):** ERP and website for a multi-branch ice cream maker.
+
+Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the team there, on business analysis and project management as well as development.
 
 ## AI and mobile
 
