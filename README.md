@@ -76,13 +76,4 @@ Cüzdan and Sanflex are SANKO's own platforms. I worked on them as part of the t
 
 ## Technology
 
-| | |
-|---|---|
-| **Languages** | C#, TypeScript, JavaScript, Python, Kotlin, SQL |
-| **Backend** | .NET, Node.js, EF Core, RabbitMQ, REST |
-| **Web** | React, Next.js, Angular |
-| **Mobile** | React Native, Android |
-| **Data** | PostgreSQL, SQL Server, SQLite |
-| **Integration** | SAP, CRM, eBA BPM, REST, SOAP |
-| **AI** | Claude API, Azure OCR |
-| **Infrastructure** | Docker, Linux, Caddy, Azure, GitLab CI/CD |
+<picture><source media="(max-width: 767px)" srcset="assets/stack-m.svg"><img src="assets/stack.svg" width="100%" alt="C#, TypeScript, JavaScript, Python, Kotlin, SQL. Web: React, Next.js, Angular. Mobile: React Native, Android. Backend: .NET, Node.js, EF Core, RabbitMQ, REST. Data: PostgreSQL, SQL Server, SQLite. AI: Claude API, Azure OCR. Integration: SAP, CRM, eBA BPM, SOAP. Infrastructure: Docker, Linux, Caddy, Azure, GitLab CI/CD."></picture>

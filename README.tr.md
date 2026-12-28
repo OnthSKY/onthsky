@@ -76,13 +76,4 @@ Cüzdan ve Sanflex, SANKO'nun kendi platformlarıdır. Orada ekibin parçası ol
 
 ## Teknoloji
 
-| | |
-|---|---|
-| **Diller** | C#, TypeScript, JavaScript, Python, Kotlin, SQL |
-| **Backend** | .NET, Node.js, EF Core, RabbitMQ, REST |
-| **Web** | React, Next.js, Angular |
-| **Mobil** | React Native, Android |
-| **Veri** | PostgreSQL, SQL Server, SQLite |
-| **Entegrasyon** | SAP, CRM, eBA BPM, REST, SOAP |
-| **Yapay zekâ** | Claude API, Azure OCR |
-| **Altyapı** | Docker, Linux, Caddy, Azure, GitLab CI/CD |
+<picture><source media="(max-width: 767px)" srcset="assets/stack-m.tr.svg"><img src="assets/stack.tr.svg" width="100%" alt="C#, TypeScript, JavaScript, Python, Kotlin, SQL. Web: React, Next.js, Angular. Mobil: React Native, Android. Backend: .NET, Node.js, EF Core, RabbitMQ, REST. Veri: PostgreSQL, SQL Server, SQLite. Yapay zekâ: Claude API, Azure OCR. Entegrasyon: SAP, CRM, eBA BPM, SOAP. Altyapı: Docker, Linux, Caddy, Azure, GitLab CI/CD."></picture>
